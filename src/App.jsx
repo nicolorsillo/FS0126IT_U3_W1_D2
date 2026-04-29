@@ -2,7 +2,7 @@ import "./App.css"
 import "bootstrap/dist/css/bootstrap.min.css"
 import MyNav from "./components/MyNav"
 import MyFooter from "./components/MyFooter"
-import AllTheBooks from "./components/AllTheBooks"
+import BookList from "./components/BookList"
 
 function App() {
   return (
@@ -11,9 +11,9 @@ function App() {
         <MyNav />
       </header>
       <main className="flex-grow-1">
-        <AllTheBooks />
+        <BookList />
       </main>
-      <footer className="position-sticky sticky-bottom">
+      <footer className="mt-5">
         <MyFooter />
       </footer>
     </div>
